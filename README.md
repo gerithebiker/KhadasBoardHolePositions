@@ -1,24 +1,46 @@
-<p align="center">
-  <img src="assets/GPhaseWhiteOutline.png" width="140" alt="GPhase logo">
-</p>
-
 # Khadas Tone2 Maker V12 – Mounting Hole Layout
 
-A dimensioned mounting-hole drawing for the Khadas Tone2 Maker V1.2 board.
+[![License: CERN-OHL-P-2.0](https://img.shields.io/badge/License-CERN--OHL--P--2.0-blue.svg)](LICENSE)
 
-The official Khadas mechanical documentation does not explicitly provide all mounting-hole center coordinates. This drawing was created using the official Khadas 3D model to make mechanical design and mounting bracket development easier.
+An independently prepared, dimensioned mounting-hole drawing for the Khadas Tone2 Maker V12 PCB.
 
-**Contents**
+The official Khadas mechanical documentation does not explicitly provide all mounting-hole center coordinates. This project was created to simplify enclosure design, mounting bracket development, and mechanical integration.
+
+## Contents
+
 - Mounting hole positions and diameters
-- Board dimensions
+- Mounting hole spacing
+- PCB dimensions
 - Top view with connector references
 - PDF and SVG drawings
 - Editable FreeCAD source
 
-**Notes**
+## Official Khadas Reference Documentation
 
-All dimensions are in millimeters. This is an independently prepared reference drawing, not an official Khadas manufacturing document.
+The following manufacturer-provided resources were used as mechanical references:
 
-Verify dimensions and PCB revision before manufacturing mating components.
+- [Official 3D CAD model (STEP)](https://dl.khadas.com/products/tone2/blueprints/cad/tone2-maker-kit-3d-model.stp)
+- [Official mechanical drawing (PDF)](https://dl.khadas.com/products/tone2/blueprints/dxf/tone2-maker-kit-pcba-v12.pdf)
+- [Official mechanical drawing (DXF)](https://dl.khadas.com/products/tone2/blueprints/dxf/tone2-maker-kit-pcba-v12.dxf)
+- [Khadas Tone2 open-source announcement](https://forum.khadas.com/t/tone2-is-open-sourced/21286)
 
-**Prepared by Geri | GPhase.**
+These external resources remain subject to their respective owners' licensing terms.
+
+## Notes
+
+- All dimensions are in millimeters.
+- This is an independently prepared reference drawing, not an official Khadas manufacturing document.
+- Verify all dimensions and PCB revisions before manufacturing mating components.
+- This project is not affiliated with or endorsed by Khadas.
+
+## License
+
+Original design work and documentation created for this repository are licensed under the CERN Open Hardware Licence Version 2 – Permissive (CERN-OHL-P-2.0).
+
+See [LICENSE](LICENSE) for the full license text.
+
+Third-party materials, manufacturer-provided CAD models, documentation, and trademarks are excluded from this license and remain subject to their respective owners' rights.
+
+Copyright © 2026 Geri Laszlo (GeriTheBiker).
+
+Prepared by Geri | GPhase.

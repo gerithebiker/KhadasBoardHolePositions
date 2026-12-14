@@ -1,2 +1,20 @@
-*.stl
+# FreeCAD backup files
 *.FCBak
+*.FCStd1
+*.FCStd2
+
+# Temporary files
+*.tmp
+*.bak
+
+# Generated mesh exports
+*.stl
+
+# Manufacturer-provided reference files
+tone2-maker-kit-3d-model.stp
+tone2-encoder-3d.stp
+tone2-enclosure-3d.stp
+tone2-maker-kit-pcba-v12.pdf
+
+# Local third-party reference materials
+/Reference/
